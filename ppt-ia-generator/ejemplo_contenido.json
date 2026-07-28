@@ -1,0 +1,51 @@
+{
+  "title": "Inteligencia Artificial en los Negocios",
+  "subtitle": "Transformación Digital y Oportunidades",
+  "slides": [
+    {
+      "title": "¿Qué es la IA?",
+      "content": [
+        "Simulación de inteligencia humana por máquinas",
+        "Aprendizaje automático y profundo",
+        "Procesamiento de lenguaje natural",
+        "Visión por computadora"
+      ]
+    },
+    {
+      "title": "Aplicaciones en Negocios",
+      "content": [
+        "Automatización de procesos",
+        "Análisis predictivo",
+        "Atención al cliente con chatbots",
+        "Optimización de cadena de suministro"
+      ]
+    },
+    {
+      "title": "Beneficios Clave",
+      "content": [
+        "Reducción de costos operativos",
+        "Mejora en la toma de decisiones",
+        "Personalización de experiencias",
+        "Ventaja competitiva"
+      ]
+    },
+    {
+      "title": "Desafíos a Considerar",
+      "content": [
+        "Inversión inicial significativa",
+        "Necesidad de talento especializado",
+        "Consideraciones éticas",
+        "Gestión del cambio organizacional"
+      ]
+    },
+    {
+      "title": "Conclusiones",
+      "content": [
+        "La IA es una herramienta transformadora",
+        "Implementación gradual recomendada",
+        "Importancia de la estrategia clara",
+        "El futuro es ahora"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+Inteligencia Artificial Aplicada
+Guía Práctica para Principiantes
+
+INTRODUCCIÓN:
+- La IA está transformando todos los sectores
+- Comprender conceptos básicos es esencial
+- Este documento presenta fundamentos clave
+
+CONCEPTOS FUNDAMENTALES:
+- Machine Learning: Aprendizaje automático
+- Deep Learning: Redes neuronales profundas
+- NLP: Procesamiento de lenguaje natural
+- Computer Vision: Visión por computadora
+
+APLICACIONES PRÁCTICAS:
+- Asistentes virtuales (Siri, Alexa)
+- Recomendaciones personalizadas
+- Detección de fraudes
+- Vehículos autónomos
+
+HERRAMIENTAS POPULARES:
+- TensorFlow de Google
+- PyTorch de Facebook
+- Scikit-learn para ML clásico
+- Keras para redes neuronales
+
+PASOS PARA EMPEZAR:
+1. Aprender Python básico
+2. Estudiar matemáticas fundamentales
+3. Practicar con datasets públicos
+4. Construir proyectos personales
+
+RECURSOS RECOMENDADOS:
+- Coursera: Cursos de Andrew Ng
+- Kaggle: Competencias y datasets
+- GitHub: Proyectos open source
+- Documentación oficial de bibliotecas
+
+CONCLUSIONES:
+- La IA es accesible para todos
+- La práctica constante es clave
+- La comunidad es muy colaborativa
+- El campo evoluciona rápidamente
